@@ -1,0 +1,32 @@
+<!DOCTYPE html> <!--DOCTYPE é um documento(DOC) com a tipagem(TYPE) HTML-->
+<html lang="pt"> <!--a tag html define o início do documento HTML e lang significa o idioma do documento-->
+
+<head> <!--a tag head define o início do cabeçalho do documento-->
+    <meta charset="UTF-8"> <!--meta tag para especificar a codificação de caracteres e o charset padrão é o UTF-8 para nós-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--meta tag para especificar a viewport do documento e isso define a largura e escala inicial do site -->
+    <title>Aula de formularios em HTML</title>
+</head>
+
+<body> <!--a tag body define o início do corpo do documento e todo deve ficar dentro do body, nunca fora-->
+
+    <h1>Formulários</h1> <!--Tudo isso é um output, a informação saiu daqui e foi jogada no site-->
+    <p>Como adicionar Inputs no HTML</p>
+
+    <form> <!--a tag form é para criar um formulário, ele cria um conjunto de campos para o usuário preencher, e a tag form tem diversos atributos-->
+        
+        <p>Digite seu nome:</p> <!--o minlength define o número mínimo de caracteres-->
+        <input required minlength="5">
+        
+        <p>Digite sua senha:</p> <!--o placeholder pode substituir o p, ele coloca um texto dentro do input-->
+        <input type="password" required> <!--o type é o atributo do input, existem diversos types-->
+        <!--o required é um atributo que torna o campo obrigatório-->
+    
+        <br/> <!--a tag br é para quebrar a linha, ou seja, pular para a próxima linha-->
+        <br/>
+    
+        <button>Salvar</button>
+
+    </form>
+
+</body>
+</html>   

@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+body{
+    background-color: #F5F5DC;
+    color:darkgoldenrod;
+    font-family: "Merriweather", serif;
+    font-style: italic;
+}
+
+h1{
+    text-align:center;
+}
+
+.deck{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-1{
+    background-color: darkcyan;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 1px #000000;
+    width: 300px;
+    margin: 20px;
+    padding:0px;
+    text-align: center;
+}
+
+.card-2{
+    background-color:#000000;   
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 1px #000000;
+    width: 300px;
+    margin: 20px;
+    padding:0px;
+    text-align: center;
+}
+
+.card-3{
+    background-color:#89cd24;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 1px #000000;
+    width: 300px;
+    margin: 20px;
+    padding:0px;
+    text-align: center;
+}
+
+.card-4{
+    background-color:#D4A013;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px 1px #000000;
+    width: 300px;
+    margin: 20px;
+    padding:0px;
+    text-align: center;
+}
+
+.card-imagem{
+    width: 100%;  /*caso o tamanho do card diminua, a imagem sempre acompanhará o tamanho disponivel do card usando % */
+    height: 200px;
+    border-radius: 15px 15px 0px 0px;
+    /*o border-radius com 4 valores, o primeiro é o canto superior esquerdo, o segundo é o canto superior direito, o terceiro é o canto inferior direito e o quarto é o canto inferior esquerdo, isso também funciona no padding*/
+}
+
+.card-corpo{
+    padding: 20px;
+    padding-top: 0px;   /*o padding-top: 0 retirou totalmente o espaço entre os elementos abaixo da imagem. */
+    margin-top: 0px;
+}
+
+.card-categoria{
+    font-weight:transparent;
+    color:rgba(184, 135, 11, 0.272);
+    margin-top: 0px;
+    text-align: left;
+}
+.capsula{
+    background-color:#F3DDF2;
+    color:#d36cc0;
+    border-radius: 20px;
+    width: fit-content;
+    padding: 5px 5px ;
+    font-size: 13px;
+    margin-top: 0px;
+    
+}
+
+.card-titulo2{
+    font-weight: bold;
+    margin-top: -10px;
+    color:#FFFFFF;
+    text-align:left;
+}
+
+.card-titulo{
+    font-weight: bold;
+    margin-top: -10px;
+    color:#000000;
+    text-align:left;
+}
+
+.card-descricao{
+    margin-top: -10px;
+    text-align: left;
+    font-weight: dark;
+}
+
+/*width = "(% de um valor)" faz com que o elemento ocupe uma porcentagem...
+do site de acordo com o espaço que ele tem. */
+
+.card-botao2{
+    background-color: #FFFFFF;
+    color:#000000;
+    border: none;
+    border-radius: 20px;
+    width: 50%;                                        
+    margin: 0px;
+    margin-top: -10px;          
+    margin-bottom: -10px;
+    padding: 5px;
+    cursor: pointer;
+    font-size:15px
+}
+
+.card-botao{
+    background-color: #000000;
+    color:#FFFFFF;
+    border: none;
+    border-radius: 20px;
+    width: 50%;                                        
+    margin: 0px;
+    margin-top: -10px;          
+    margin-bottom: -10px;
+    padding: 5px;
+    cursor: pointer;
+    font-size:15px
+}
+

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classes em CSS</title>
+    
+    <link rel="stylesheet" href="09_classes.css"/>
+
+</head>
+<body>    
+
+<!--o atributo class e seu valor citado procura o class que eu criei no css do site e atribui à tag indicada-->
+<!--a unica função da tag DIV é para criar separações em que o div se comporta como o "pai" das tags incluidas, ou seja, 
+mudanças no div daquele grupo, afeta somente aquele grupo-->
+
+<div class="menu" >   <!--a div faz com que as tags incluidas comportem o site todo, possibilitando o text align funcionar-->
+    <button>Produtos</button>
+    <button>Sobre nós</button>
+    <button>Contato</button>
+</div>
+
+<div class="cabecalho" >
+    <h1 class="titulo"> Gui's Ice Cream</h1>   
+    <p class="subtitulo" > Uma esperiência de sabor</p>
+    <p class="secao" > Os melhores sorvetes de São Carlos estão aqui!</p>
+</div>
+
+        <h2 class="secao"> Produtos </h2>
+        
+<div class="card" >
+    <img src="https://placehold.co/300x200"/>   <!--esse site serve para criar uma imagem das proporções ditas para visualizar como seria-->
+    <p class="card-titulo" >Sorvete de chocolate</p>
+    <p class="card-descricao" > <small> Chocolate feito de creme de leite e especiarias com chocolate belga e gotas de baunilha. </small> </p>
+    <p class="card-preco" > R$ 6,90</p>
+    <button class="card-botao" >COMPRAR</button>
+</div>
+    
+</body>
+</html>

@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+body{
+    color:darkgoldenrod;
+    background-color: #222222;
+    font-family: "Merriweather", serif;
+    font-style: italic;
+}                                            /* ctrl + ; cria um comentario de linha no css. */
+
+.cabecalho{
+    background-color:#F5F5DC;
+    text-align:center;
+    margin:50px;
+    padding:20px;
+    border-radius: 100px;
+    box-shadow: 1px 2px 3px 4px #FFD700;
+}
+
+.cabecalho h1{  /*colocando dessa maneira, dentro da div ou das classes cabeçalho, o h1 vai ter as propriedades que estão aqui*/
+    color:red;
+    font-weight: bold;
+    margin: -5px;  /*margin: (Valor"px") tira o espaço entre o h1 e o p, isso por causa do valor negativo*/
+}
+                /*é possível colocar valores negativos para outros resultados com o margin. */
+
+.cabecalho p{  /*colocando dessa maneira, dentro da div ou das classes cabeçalho, o p vai ter as propriedades que estão aqui*/
+    color:blue;
+    font-weight: bold;
+    margin: -5px;
+    margin-bottom: 20px;  /*margin-bottom: (Valor"px") aumenta o espaço entre o p e o botão*/
+    margin-top: 5px;  /*margin-top: (Valor"px") aumenta o espaço entre o h1 e o p*/
+}
+
+.botao{
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px 10px;
+    background-color: #FDFBF7 ; 
+    color:#000000;
+    border: 2px solid darkgoldenrod;    
+    cursor: pointer;  
+}
+
+.botao-principal{
+    background-color: darkgoldenrod;
+    color:#FDFBF7;
+    border: none;
+    cursor: pointer;
+}
+
+.botao-invertido{
+    background-color: #F5F5DC;        /*background-color: transparent deixa o fundo transparente*/
+    border: 2px solid darkgoldenrod;
+    color:darkgoldenrod;
+    cursor: pointer;
+}
+

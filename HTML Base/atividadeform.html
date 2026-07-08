@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade de Formulários</title>
+</head> 
+
+<body>
+
+    <h1>Cadastro de Usuários</h1>
+
+    <h2>Informações Pessoais</h2>
+
+    <form>
+
+        <a>Nome Completo:</a> <!-- a tag A para deixar o espaço entre o texto e o input menor-->
+        <br/>
+        <input type="text" required minlength="10" size="40"/> 
+
+        <br/> <!-- duas tags br para deixar um espaçamento entre as caixas input-->
+        <br/> 
+
+        <a>Email:</a>
+        <br/>
+        <input type="email" required minlength="20"/>
+
+        <br/>
+        <br/>
+
+        <a>Senha:</a>
+        <br/>
+        <input type="password" required minlength="10"/>
+
+        <br/>
+        <br/>
+
+        <a>Data de Nascimento:</a>
+        <br/>
+        <input type="date" required/>
+
+        <br/>
+        
+        <p>Interesses:</p>
+
+            <input type="checkbox" /> <a> Programação </a> <br/> <!-- o br aqui faz com que as boxes fiquem ordenadas verticalmente no site-->
+            <input type="checkbox" /> <a> Desing </a> <br/>
+            <input type="checkbox" /> <a> Análise de Dados </a> <br/>
+
+        <br/>
+
+        <h2>Local da Entrega</h2>
+
+        <a>CEP:</a>
+        <br/>
+        <input type="text" required minlength="9" maxlength="9"/> <!--o maxlength define o número máximo de caracteres permitidos-->
+        
+        <br/>
+        <br/>
+
+        <a>Endereço Completo:</a>
+        <br/>
+        <input type="text" required size="55" placeholder="Rua,número,bairro..."/>
+
+        <br/>
+        <br/>
+
+        <a>Cidade:</a>
+        <br/>
+        <select required> <!--a tag select cria uma caixa de seleção, e a tag option cria as opções dentro da caixa-->
+            <option value="">Selecione</option> <!--o value é o valor que será enviado para o servidor quando o formulário for enviado,o value vazio significa que o "Selecione" será a primeira opção amostra-->
+            <option value="sao_paulo">São Paulo</option> <!--não é preciso p nem a para criar um texto nessa tag-->
+            <option value="araraquara">Araraquara</option>
+            <option value="ribeirao_preto">Ribeirão Preto</option>
+        <select/>
+
+        <br/>
+        <br/>
+
+        <h2>Preferências</h2>
+
+        <p>Tipos de entrega:</p>
+
+            <input type="radio" name="entrega" required value="pac" checked /> PAC <br/> <!--o radio é para criar opções de escolha única, o nome é para agrupar as opções, ou seja, todas as opções com o mesmo nome pertencem ao mesmo grupo-->
+            <input type="radio" name="entrega" required value="sedex" /> Sedex <br/> <!--o checked é para deixar a opção marcada por padrão, ou seja, quando o usuário abrir o site, essa opção já estará marcada-->
+            <input type="radio" name="entrega" required value="correios" /> Correios <br/>
+
+        <br/>
+
+        <a>Observações:</a>
+        <br/>
+        <textarea rows="7" cols="50"></textarea> <!--a tag textarea é para criar uma caixa de texto maior-->
+        <!--o rows é para definir o número de linhas da caixa de texto, e o cols é para definir o número de colunas da caixa de texto-->
+        
+        <!--<input type="text" size="50" style="height: 120px" /> esse é outro modo mas mais feio. O atributo style pode definiar a altura e o comrpimento do type usado-->
+
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,11 @@
+É necessário pular mais de uma linha no arquivo .md para pular uma linha no documento.
+
+#(texto) = h1
+
+##(texto) = h2
+
+`(texto para marcar/destacar)`, não é necessário o ().
+
+- (texto) = cria um tópico.
+
+crtl + shift + V formata o md para sua forma final.

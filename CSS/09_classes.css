@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap');
+
+body{
+    font-family: "Merriweather", serif;
+    font-style: italic;
+    font-weight: 500;
+}
+
+.menu{
+    text-align: center;
+}                       /*para melhor organização, colocar as classes na ordem de importância/quando aparecem*/
+
+.cabecalho{
+    background-color:#5D4037;
+    text-align: center;
+}
+
+.titulo{  /*para criar uma classe para que determinados elementos mudem, é . + (nome escolhido) { */
+    color:#212121;
+    text-align: center;
+    font-size: 35px;
+}
+          /*segurar alt com o cursor no lugar e usar as setinhas, é possivel alterar as linhas mudando as de lugar */
+.subtitulo {
+    color:#757575;
+    text-align: center;  /*o padrão de cores nos sites, é o valor hexadecimal das cores */   
+    font-size: 25px;
+}
+
+.secao{
+    text-align: center;
+    color:#795548;
+    font-size: 30px;
+}
+
+.card{
+    background-color: #D7CCC8;
+    width:300px ;      /*para mudar o botão de lugar, é preciso colocar o text-align na classe "pai", ou seja, nesse caso o card */
+    text-align: center;
+}
+
+.card-titulo{   
+    font-size: 25px;
+    color:#FFC107
+}
+
+.card-descricao{
+    font-size: 15px;
+    text-align: left;
+}
+
+.card-preco{
+    font-size: 25px;
+    color:#FFC107;
+    text-align: left;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+}
+
+.card-botao{
+    color:white;
+    background-color: #795548;
+}
