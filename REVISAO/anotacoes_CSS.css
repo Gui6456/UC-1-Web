@@ -1,0 +1,73 @@
+.anotacoes-CSS{
+
+/* Para mudar especificamente uma tag da html (Ex:body) só colocar o nome e as mudanças, e para criar uma classe é .(nome da classe) e as mudanças. */
+
+    background-color: transparent, /* deixa o fundo transparente */
+
+    background-color: "(cor)" /*muda a a cor do fundo do texto ou botão. */
+
+    background-image: url(./(imagem.png)) /*coloca uma imagem de fundo no site, ou no botão ou texto ou div.*/
+
+    background-repeat: no-repeat, /*faz com que a imagem de fundo não se repita, e fique apenas uma vez.*/
+
+    background-size: cover,auto,etc /*faz com que a imagem de fundo ocupe todo o espaço do elemento selecionado, podendo ser um botão, div ou texto.*/
+
+    text-align: "(center,left,right)" /*coloca o texto no centro ou qualquer lado, para mudar um botão de lugar, colocar em uma div.*/
+
+    color: (cor) /*muda a cor do texto.*/     px=pixels
+    
+    font-size = "(10px,100px,....)" /*muda o tamanho da fonte do texto.*/
+    
+    font-family = "(nome da fonte e tipo)" /*muda a tipagem do texto, no caso muda sua fonte.*/
+    
+    padding = "(10px,100px,...)" aumenta a área da div ou outros de forma interna no site, aumentando sua área total. Ao colocar 2 valores no mesmo comando, o primeiro aumenta a altura e o segundo aumenta a largura.
+    /*ponto inportante, o padding aumenta á area interna do elemento, e o margin aumenta a area externa do elemento, aumentando a distancia entre os elementos*/
+    
+    padding-bottom = /*aumenta o espaçamento na parte de baixo em relação ao elemento.*/
+
+    padding-top = /*aumenta o espaçamento na parte de cima em relação ao elemento.*/
+    
+    margin = "(10px,100px,...)" /*muda a distancia da div ou outros para o topo, fundo, esquerda e direita do site, alterando o posicionamento da div no site.*/
+    
+    margin-bottom = /*aumenta o espaçamento na parte de baixo em relação ao elemento.*/
+    
+    margin-top = /*aumenta o espaçamento na parte de cima em relação ao elemento.*/
+
+    line-height = "(10px,100px,...)" /*muda a altura da linha do texto, aumentando o espaçamento entre as linhas do texto.*/
+
+    border-radius = "(10px,100px,...) arredonda a área da div ou outros selecionados, colocando dobras e bordas, semelhante a um globo.
+    
+    border : "(1px,...) solid ou outros + (cor)" /*muda a grossura da borda, como ela vai ser é e sua cor.*/
+    
+    border : none, /*tira a borda.*/
+    
+    box-shadow = "(10px,20px,30px,40px,... + cor em hexadecimal #...) é necessário no mínimo 3 à 4 medidas para a sombra ser criada na CAIXA selecionada da div, para texto é text-shadow.
+    
+    cursor: pointer, /*muda o cursor do mouse para uma mãozinha ao colocar o mouse em cima do botão.*/
+    
+    font-weight: "bold = negrito, ou números", /*modifica o peso da fonte.*/
+    
+    width = "(10px,100px,...)" /*muda o tamanho/largura (em outros casos só a largura) da div também ou outros, fazendo com que ela ocupe uma certa parte do site, e não ele todo. */
+
+    width = "(% de um valor)" /*faz com que o elemento ocupe uma porcentagem do site de acordo com o espaço que ele tem.*/
+
+    width = "fit-content" /*faz com que o elemento ocupe o espaço do conteúdo que ele tem, sem aumentar ou diminuir.*/
+
+    height = "(10px,100px,...)" /*muda o tamanho/altura (em outros casos só a altura) da div também ou outros, fazendo com que ela ocupe uma certa parte do site, e não ele todo. */
+
+    display = "(block, inline, flex, grid, none)" /*muda a forma de exibição do elemento, podendo ser em bloco, em linha, em grade, flexível ou nenhum (tudo some).*/
+    
+    flex = "(row, column, row-reverse, column-reverse)" /*muda a direção do conteúdo da div, podendo ser de cima para baixo ou de baixo para cima, ou da esquerda para direita e vice-versa.*/
+    
+    gap: ...px /*cria um espaçamento entre os cards*/
+
+    justify-content: center,end,start /*centraliza os cards na tela, tbm existe o start(esquerda pra direita) e end (direita pra esquerda)*/
+    
+    header = é responsável por criar o cabeçalho do site, onde geralmente fica o menu, logo e etc.*/
+
+    nav = é responsável por criar a barra de navegação do site, onde geralmente fica o menu, logo e etc.*/
+
+    position = "(absolute, relative, fixed, sticky)" /*muda a posição do elemento selecionado, podendo ser fixa, relativa, absoluta ou grudada em algum elemento.*/
+
+
+}

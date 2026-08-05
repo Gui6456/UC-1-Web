@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+
+body{
+    background-color:#0D0D0D;
+}
+
+header{
+    background-color: black;
+    color: white;
+    width: 100%;
+    position: fixed;
+    z-index: 5;
+    top: 0;
+    left: 0;
+    padding-inline: 0px;
+}
+
+nav{
+    height: 70px;
+    width: 40%;
+    margin-inline: auto;
+    justify-content: space-between;
+    display: flex;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.nav-list{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    text-decoration: none;
+    margin-top: 25px;
+    font-weight: bold;
+}
+.logo{
+    width: 40px;
+    float: left;
+    position: absolute; left: 40px; bottom: 10px; top: 10px;
+}
+
+.botao-config{
+    position: absolute; right:0;
+    display: flex;
+    gap: 30px;
+    margin-right: 50px;
+    margin-top: 20px;
+    margin-left: 0px;
+}
+
+.botao-custom{
+    background-color:#21302E;
+    color:white;
+    border-radius: 60px;
+    border: none;
+    padding: 8px 14px ;
+    font-size: 9px;
+    font-weight: bold;
+    display: inline-flex;
+}
+
+.botao-img{
+    width: 15px;
+    height: 15px;
+    margin-top:-2px;
+    margin-right: 2px;
+}
+
+.menu-flutuante{
+    background-color: #FFFFFF;
+    z-index: 10;
+    position:fixed; /*o fixed faz com que seja possivel fazer um menu fixo e flutuante no site */
+    width: 600px;
+    left: 50%;
+    transform: translateX(-50%); /*centraliza o menu flutuante na tela, independente do tamanho da tela*/
+    border-radius: 50px;
+    width: fit-content ;
+    letter-spacing: 2px;
+    padding: 2px 15px ;
+    margin-top: -100px;
+    color: #0E5848;
+
+}
+
+.menu-flutuante ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 10px 0px 10px 0px;
+    margin: 0px;
+    gap: 20px;
+    font-size: 10px;
+    white-space: nowrap;
+    font-weight: bold;
+    line-height: 8px;
+}
+
+.menu-flutuante span{
+    color:#25685F;
+    display: flex;
+    justify-content: space-around;
+    left: 0;
+    font-size:8px;
+    font-weight: lighter;
+}
+
+
+.video-background{
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(40%);
+}
+
+.cabecalho{
+    text-align: center;
+    font-family: 'Sofia Sans', sans-serif;
+    position: relative;
+    color: white;
+}
+
+.titulo{
+    font-size: 40px;
+    margin-top: 180px;
+    margin-bottom: 60px;
+}
+
+.subtitulo{
+    margin-top: -50px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+
+.info{
+    font-size: 16px;
+    margin-top: 65px;
+    letter-spacing: 2px;
+}
+
+.info2{
+    font-size: 13px;
+    margin-top: -8px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.texto{
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.botao{
+    font-family: 'Sofia Sans', sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    border-radius: 50px;
+    border: none;
+    padding: 13px 13px 13px 13px;
+    letter-spacing: 1px;
+    color: white;
+    cursor: pointer;
+    background-color:#079775;
+    background: linear-gradient(45deg,#154C47,#0F836A)   /*o linear-gradient cria um degradê de cores, podendo ser em qualquer direção, e com qualquer cor.*/
+}
+
+.partners{
+    width: 100px;
+}

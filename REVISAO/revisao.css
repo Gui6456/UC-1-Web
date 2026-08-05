@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Roboto Condensed", sans-serif;
+    background-color: #D99962;
+    background-image: url(./fundoImg.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.titulo{
+    font-family: "Oswald", sans-serif;
+    font-size: 80px;
+    color: #733F2D;
+    text-align: center;
+    margin-bottom: -25px;
+    margin-top: 20px; 
+    line-height: 80px;
+    padding-top: 100px;
+}
+
+.subtitulo{
+    font-family: "Oswald", sans-serif;
+    font-size: 50px;
+    text-align: center;
+    color: #A67153; 
+    line-height: 60px;
+}
